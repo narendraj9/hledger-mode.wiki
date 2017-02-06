@@ -13,8 +13,9 @@ Why is this important?
 
 I think reports are very messy if we directly deal with the report content in a buffer. It is difficult to generate a slightly different report from an existing report if all you have is the report content and not the specification, e.g. re-generating the report with flat format accounts rather than tree-like account names.
 
+## Vanilla Emacs install with MELPA
+    M-x package-install hledger-mode
 ## Spacemacs install
 [instructions](https://github.com/narendraj9/hledger-mode/wiki/Spacemacs-Instructions)
-
 
 
