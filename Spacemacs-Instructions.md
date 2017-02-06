@@ -4,9 +4,7 @@ Welcome to the hledger-mode wiki!
 
 ### Instructions for Spacemacs:
 
-The emacs major mode hledger-mode relies on the cli tool hledger. You can install this with 
-
-    brew install hledger
+First, install the cli tool hledger. [Instructions.](http://hledger.org/download.html)
 
 To install hledger-mode in spacemacs, add it to your list of packages under
 
