@@ -14,7 +14,7 @@ Why is this important?
 I think reports are very messy if we directly deal with the report content in a buffer. It is difficult to generate a slightly different report from an existing report if all you have is the report content and not the specification, e.g. re-generating the report with flat format accounts rather than tree-like account names.
 
 ## Spacemacs install
-
+[instructions](https://github.com/narendraj9/hledger-mode/wiki/Spacemacs-Instructions)
 
 
 
