@@ -1,7 +1,8 @@
 Welcome to the hledger-mode wiki!
 
 ## Introduction
-
+Hledger mode is an emacs major mode that interacts with the plain-text accounting program [hledger](http://hledger.org).
+## Wiki
 I intend to use this space for everything related to the usage, design and implementation of ideas that I or other users find interesting.
 
 ## Design Notes
@@ -12,6 +13,7 @@ Why is this important?
 
 I think reports are very messy if we directly deal with the report content in a buffer. It is difficult to generate a slightly different report from an existing report if all you have is the report content and not the specification, e.g. re-generating the report with flat format accounts rather than tree-like account names.
 
+## Spacemacs install
 
 
 
