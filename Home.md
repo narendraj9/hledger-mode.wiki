@@ -21,4 +21,4 @@ I think reports are very messy if we directly deal with the report content in a 
 ## OSX gotchas
 When installing via `brew install hledger`, the binaries are placed in `/usr/local/bin`, but when using the GUI version of Emacs that path isn't necessarily passed in at start-up. This is apparently a common issue on OSX, so a nice package called [exec-path-from-shell](https://github.com/purcell/exec-path-from-shell) exists to ensure the $PATH you see in, say, bash, is available to emacs.
 
-This resolved a really frustrating issue whereby company-completion wasn't working because the `shell-command-to-string` function couldn't find hledger due to it being at /usr/local/bin.
+This resolved a really frustrating issue whereby company-completion wasn't working because the `shell-command-to-string` function couldn't find hledger due to it being at /usr/local/bin. This resulted in the hledger-accounts-cache always being nil, and thus company had no completions to offer. Also, `hledger-run-command` always failed as well.
