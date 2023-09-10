@@ -3,7 +3,34 @@ Welcome to the hledger-mode wiki!
 ## Introduction
 Hledger mode is an emacs major mode that interacts with the plain-text accounting program [hledger](http://hledger.org).
 ## Wiki
+
 I intend to use this space for everything related to the usage, design and implementation of ideas that I or other users find interesting.
+
+### Using Multiple Hledger Directories
+
+If you manage various hledger directories, you can leverage `dir-locals` to dynamically set the hledger-jfile.
+
+Insert the following into a `.dir-locals.el` file and place it within each of your hledger directories:
+
+```emacs-lisp
+((nil .
+      (
+       (eval . (setq-local
+		current-directory (expand-file-name (locate-dominating-file
+						     default-directory ".dir-locals.el"))))
+       (eval . (setq-local hledger-jfile (expand-file-name "main.journal"
+							   current-directory)))
+       )))
+```
+
+Additionally, to refresh the account cache, configure the following variable:
+
+```elisp
+(setq hledger-invalidate-completions '(on-edit on-save on-idle))
+```
+
+This ensures the cache updates upon file edits, saves, or when Emacs remains idle for a period.
+
 
 ## Design Notes
 
